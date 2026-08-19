@@ -1,16 +1,16 @@
-## Hi there 👋
+# Olá, eu sou o Bruno Rodrigues 👋
 
-<!--
-**brodrigues-dev/brodrigues-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor Web e estudante de Tecnologia em Sistemas para Internet.
 
-Here are some ideas to get you started:
+## 🚀 Sobre mim
+- 🎓 Estudando desenvolvimento web com foco na ecossistema JavaScript (React) para o Front-End.
+- ☕ Estudando Java e Programação Orientada a Objetos (POO) por conta própria para o Back-End.
+- 💻 Focado na criação de projetos práticos e sistemas completos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologias e Ferramentas
+- **Front-End & UI:** HTML5, CSS3, JavaScript, Figma
+- **Back-End & Linguagens:** Java
+- **Ferramentas:** Git, GitHub, VS Code, Intellij
+
+## 📫 Como me encontrar
+- **Email:** brzao67332@gmail.com
